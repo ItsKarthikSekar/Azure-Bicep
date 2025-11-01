@@ -1,0 +1,28 @@
+{
+  "projectName": {
+    "value": "test-project-acc"
+  },
+  "adminUsername": {
+    "value": "<YOUR-ADMIN-USERNAME>"
+  },
+  "adminPassword": {
+    "value": "<YOUR-ADMIN-PASSWORD>"
+  },
+  "allowedIpsForSSH": {
+    "value": [
+      "<YOUR-IP-ADDRESS>"
+    ]
+  },
+  "addressPrefix": {
+    "value": "10.20.0.0/16"
+  },
+  "subnetPrefix": {
+    "value": "10.20.1.0/24"
+  },
+  "tags": {
+    "value": {
+      "Project": "Test Project",
+      "Environment": "Acceptance"
+    }
+  }
+}

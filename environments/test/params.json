@@ -1,0 +1,17 @@
+{
+  "projectName": {
+    "value": "test-project"
+  },
+  "addressPrefix": {
+    "value": "10.10.0.0/16"
+  },
+  "subnetPrefix": {
+    "value": "10.10.1.0/24"
+  },
+  "tags": {
+    "value": {
+      "Project": "Test Project",
+      "Environment": "Test"
+    }
+  }
+}
